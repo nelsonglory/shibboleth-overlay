@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE pkgmetadata SYSTEM "http://www.gentoo.org/dtd/metadata.dtd">
 <pkgmetadata>
-	<maintainer type="project">
-		<email>cpp@gentoo.org</email>
-		<name>Gentoo C++ Project</name>
+	<maintainer type="person">
+		<email>roderick.braun@ph-freiburg.de</email>
+		<name>Roderick Braun</name>
 	</maintainer>
-	<use>
-		<flag name="xalan">Enable support for XSLT and XPath parsing 
-			by <pkg>dev-libs/xalan-c</pkg></flag>
-		<flag name="nss">Use <pkg>dev-libs/nss</pkg> for certain crypto
-			operations (configureable at runtime)</flag>
-	</use>
+	<upstream>
+		<remote-id type="codeberg">Shibboleth/cpp-sp</remote-id>
+		<bugs-to>https://atlassian.net</bugs-to>
+	</upstream>
 </pkgmetadata>
